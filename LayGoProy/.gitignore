@@ -41,3 +41,8 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Archivos ZIP
+*.zip
+LayGoProy.zip
+LayGoProy2.zip
